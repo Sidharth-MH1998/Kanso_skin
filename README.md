@@ -2,7 +2,19 @@
 
 Kansō (簡素) is a Japanese-inspired Rainmeter skin suite for Windows. Five matching widgets form a vertical column designed for the left side of a 1440p display.
 
-**[Download the Rainmeter installer](https://github.com/Sidharth-MH1998/Kanso_skin/raw/refs/heads/main/install/Kanso_1.0.0.rmskin)**
+**[Download the Rainmeter installer](https://github.com/Sidharth-MH1998/Kanso_skin/releases/download/v1.0.0/Kanso_1.0.0.rmskin)** · [All releases](https://github.com/Sidharth-MH1998/Kanso_skin/releases)
+
+## Widget previews
+
+These renders use sample data to show the layout and finishes.
+
+**Starter layout in Glass with Vermilion accents**
+
+![Kansō’s five glass widgets stacked vertically, with two clocks, system usage, media controls, app shortcuts and power controls](docs/screenshots/starter-layout.png)
+
+**Media, Launcher and Power in Paper**
+
+![The Paper finish with a 24-band audio spectrum, six app shortcuts, battery status and four power buttons](docs/screenshots/media-and-controls.png)
 
 ## Install
 
@@ -37,3 +49,4 @@ From PowerShell in the repository folder, run:
     .\Build-Package.ps1
 
 The package is written to dist/Kanso_1.0.0.rmskin.
+
